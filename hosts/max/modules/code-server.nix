@@ -9,7 +9,7 @@ let
 in
 {
   homelab.oci-containers.code-server = {
-    image = "lscr.io/linuxserver/code-server:latest@sha256:c92acedc80d6d313c55ec90940bd0075e12f0fb05c794707e047cd7d09bfeeb3";
+    image = "lscr.io/linuxserver/code-server:latest@sha256:e4769159909a5e16b886cd9a04dbc31022adc69d87fe487a290b176403e657ab";
     environmentFiles = [
       config.sops.secrets.max-docker-env.path
       config.sops.secrets.code-server-env.path

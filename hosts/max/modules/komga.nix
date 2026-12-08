@@ -9,7 +9,7 @@ let
 in
 {
   homelab.oci-containers.komga = {
-    image = "docker.io/gotson/komga:latest@sha256:e4198a0d529d2be70bee5012484538154897c2d3071043b133bdaeacb806444e";
+    image = "docker.io/gotson/komga:latest@sha256:3585021bc37f2a6dd4247c7501c918cf5d760f4e20aaded6cbdc02730369e115";
     environmentFiles = [
       config.sops.secrets.max-docker-env.path
     ];
