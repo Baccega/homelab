@@ -9,7 +9,7 @@ let
 in
 {
   homelab.oci-containers.forward-proxy = {
-    image = "docker.io/qmcgaw/gluetun:latest@sha256:6f4361a65e23af59efa7830684f121cecd09e40346dc1de38a05ebf36b7be10e";
+    image = "docker.io/qmcgaw/gluetun:latest@sha256:27a9e65748a81c727f20c582155b1e9d0d4257f007ec7ff168c4629524f6886f";
     environmentFiles = [
       config.sops.secrets.max-docker-env.path
       config.sops.secrets.forward-proxy-env.path
