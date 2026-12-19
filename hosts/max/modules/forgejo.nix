@@ -14,7 +14,7 @@ let
 in
 {
   homelab.oci-containers.forgejo = {
-    image = "codeberg.org/forgejo/forgejo:17@sha256:7bf5cf75fd7041545a81f44581a2cc4683d8ecd71e9600c95cdc9294185306b8";
+    image = "codeberg.org/forgejo/forgejo:17@sha256:e48e91547a2d7dcfc32e667d27a5b168e3e38d08e8d242dcfdc3d945d725ea66";
     environment = {
       FORGEJO__server__DOMAIN = hostname;
       FORGEJO__server__ROOT_URL = rootUrl;

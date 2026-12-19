@@ -9,7 +9,7 @@ let
 in
 {
   homelab.oci-containers.plex = {
-    image = "ghcr.io/linuxserver/plex:latest@sha256:45555824a9d1559dea24d68a41fa2feed4dfccd584a87314530add33585451ea";
+    image = "ghcr.io/linuxserver/plex:latest@sha256:cccb24c602dffb1b157d6170827bfde7947823e9dffcb4e3a13736edc373c8a8";
     environmentFiles = [
       config.sops.secrets.max-docker-env.path
     ];
