@@ -9,7 +9,7 @@ let
 in
 {
   homelab.oci-containers.prowlarr = {
-    image = "ghcr.io/linuxserver/prowlarr:latest@sha256:425932f2e287921add8ce5378730de5120e4375f697006d948f1cd6abc209f67";
+    image = "ghcr.io/linuxserver/prowlarr:latest@sha256:1aa1afd6c10534389d0659d61108d9a5a983dff0e7e03e39c93b53a64c2df0e0";
     environmentFiles = [
       config.sops.secrets.max-docker-env.path
     ];
