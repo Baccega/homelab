@@ -9,7 +9,7 @@ let
 in
 {
   homelab.oci-containers.esphome = {
-    image = "ghcr.io/esphome/esphome:stable@sha256:fdb7390acb8882e11648b96b1fb40c0dff3955ae49ff3c589e111bec717ca122";
+    image = "ghcr.io/esphome/esphome:stable@sha256:ea612bdd139049795a2198cf11535867a393342de2e4c131d3d776be808cfa22";
     volumes = [
       "${constants.users.sandro.home}/esphome:/config"
       "/dev:/dev"
