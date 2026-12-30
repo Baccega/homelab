@@ -9,7 +9,7 @@ let
 in
 {
   homelab.oci-containers.n8n = {
-    image = "docker.io/n8nio/n8n:next@sha256:4081c664e5529bf7c67ef82a95c843a3d2ab7e338f710e8ce6c69d4719e0105c";
+    image = "docker.io/n8nio/n8n:next@sha256:9edb106b212c32d859ef19db424e0fbc6aeead1867e829e2acf044db4e0b3069";
     environmentFiles = [
       config.sops.secrets.max-docker-env.path
     ];
