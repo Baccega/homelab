@@ -9,7 +9,7 @@ let
 in
 {
   homelab.oci-containers.sabnzbd = {
-    image = "lscr.io/linuxserver/sabnzbd:latest@sha256:4d4ed164011a0f0ba287604e01cd0fb17115060b0c29824c025bcdac0292a11c";  
+    image = "lscr.io/linuxserver/sabnzbd:latest@sha256:dfadf85afbfbc13e93454e6f281cfdfc0ede61f91430274c095d35905862466b";  
     environmentFiles = [
       config.sops.secrets.max-docker-env.path
     ];

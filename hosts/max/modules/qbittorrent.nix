@@ -9,7 +9,7 @@ let
 in
 {
   homelab.oci-containers.qbittorrent = {
-    image = "ghcr.io/linuxserver/qbittorrent:latest@sha256:5f60c84225b8798b5e5d80773b5f9788858062ae925984be76718bea912f32a7";
+    image = "ghcr.io/linuxserver/qbittorrent:latest@sha256:868760f6cfd3c2c5ecb759ddf95767f054cd2d04a4bae5bc5968274b171c6754";
     environmentFiles = [
       config.sops.secrets.max-docker-env.path
     ];
